@@ -28,6 +28,8 @@ Users can manage tasks across different columns like TODO , IN PROGRESS, and DON
 ---
 
 ## 📦 Installation
+<img width="1359" height="634" alt="image" src="https://github.com/user-attachments/assets/24d2b933-3483-4278-a640-a4e365587657" />
+
 
 ```bash
 git clone https://github.com/your-username/kanban-board.git
@@ -36,4 +38,4 @@ npm install
 npm run dev
 ```
 
-(image.png)
+
