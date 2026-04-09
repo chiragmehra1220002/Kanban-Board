@@ -29,6 +29,8 @@ Users can manage tasks across different columns like TODO , IN PROGRESS, and DON
 
 ## 📦 Installation
 <img width="1359" height="634" alt="image" src="https://github.com/user-attachments/assets/24d2b933-3483-4278-a640-a4e365587657" />
+<img width="1334" height="614" alt="image" src="https://github.com/user-attachments/assets/8f3c3061-3f72-4864-9af5-c945abc2d3f9" />
+
 
 
 ```bash
